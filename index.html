@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard DASS</title>
+<meta name="description" content="Dashboard skor depresi, kecemasan, dan stres (DASS) yang membaca data dari CSV/Google Sheets di GitHub.">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f5f6f8; --surface:#fff; --line:#e4e6ea; --grid:#eceef1;
+  --tx:#191919; --tx2:#666; --accent:#257de0;
+  --s1:#257de0; --s2:#f47230; --s3:#00b894;
+  --r5-1:#84b9f3; --r5-2:#519ced; --r5-3:#257de0; --r5-4:#1b64be; --r5-5:#0f4a96;
+  --r4-1:#84b9f3; --r4-2:#338ced; --r4-3:#1b64be; --r4-4:#0f4a96;
+  --r3-1:#84b9f3; --r3-2:#257de0; --r3-3:#0f4a96;
+  --hm0:#e8f1fd; --hm1:#0e3d7e; --warn-bg:#fff7e0; --warn-tx:#6b4a00;
+}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])){
+  color-scheme:dark;
+  --bg:#121212; --surface:#191919; --line:#2c2c2c; --grid:#262626;
+  --tx:#efefef; --tx2:#9c9c9c; --accent:#338ced;
+  --s1:#338ced; --s2:#e76624; --s3:#00a888;
+  --r5-1:#1757ac; --r5-2:#2370cd; --r5-3:#338ced; --r5-4:#6aabf1; --r5-5:#9dc8f7;
+  --r4-1:#1757ac; --r4-2:#2370cd; --r4-3:#519ced; --r4-4:#9dc8f7;
+  --r3-1:#1757ac; --r3-2:#338ced; --r3-3:#9dc8f7;
+  --hm0:#202a36; --hm1:#6aabf1; --warn-bg:#2b2410; --warn-tx:#e8cf8a;
+}}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#121212; --surface:#191919; --line:#2c2c2c; --grid:#262626;
+  --tx:#efefef; --tx2:#9c9c9c; --accent:#338ced;
+  --s1:#338ced; --s2:#e76624; --s3:#00a888;
+  --r5-1:#1757ac; --r5-2:#2370cd; --r5-3:#338ced; --r5-4:#6aabf1; --r5-5:#9dc8f7;
+  --r4-1:#1757ac; --r4-2:#2370cd; --r4-3:#519ced; --r4-4:#9dc8f7;
+  --r3-1:#1757ac; --r3-2:#338ced; --r3-3:#9dc8f7;
+  --hm0:#202a36; --hm1:#6aabf1; --warn-bg:#2b2410; --warn-tx:#e8cf8a;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;justify-content:space-between;margin-bottom:14px}
+h1{font-size:22px;margin:0 0 2px;letter-spacing:-.01em}
+.sub{color:var(--tx2);font-size:13px;margin:0}
+.btn,select,input[type=search]{font:inherit;font-size:13px;color:var(--tx);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+.btn{cursor:pointer}.btn:hover{border-color:var(--tx2)}
+.btn:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.notice{background:var(--warn-bg);color:var(--warn-tx);border-radius:10px;padding:9px 12px;font-size:13px;margin-bottom:14px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.filters label{font-size:12px;color:var(--tx2);display:flex;flex-direction:column;gap:3px}
+.filters .count{margin-left:auto;font-size:13px;color:var(--tx2);align-self:flex-end;padding-bottom:7px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi .l{font-size:12px;color:var(--tx2)}
+.kpi .v{font-size:26px;font-weight:650;letter-spacing:-.02em;line-height:1.2}
+.kpi .v small{font-size:13px;font-weight:400;color:var(--tx2)}
+.kpi .n{font-size:12px;color:var(--tx2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px;margin-bottom:12px}
+.card h2{font-size:15px;margin:0 0 2px}
+.card .cap{font-size:12px;color:var(--tx2);margin:0 0 10px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:8px}
+.seg button{font:inherit;font-size:12px;border:0;background:var(--surface);color:var(--tx2);padding:5px 10px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--accent);color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--tx2);margin-bottom:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.stack{margin-bottom:16px}
+.stack .t{font-size:13px;font-weight:600;margin-bottom:5px;display:flex;justify-content:space-between}
+.stack .t span{font-weight:400;color:var(--tx2)}
+.bar{display:flex;gap:2px;height:30px}
+.bar div{height:100%;border-radius:4px;min-width:0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;overflow:hidden;white-space:nowrap;cursor:default}
+.bar div.dk{color:#111}
+svg text{fill:var(--tx2);font-size:11px}
+.hm{border-collapse:separate;border-spacing:2px;width:100%;font-size:12px}
+.hm th{font-weight:500;color:var(--tx2);padding:4px;font-size:11px}
+.hm td{text-align:center;border-radius:4px;padding:10px 4px;font-variant-numeric:tabular-nums}
+.hm th.r{text-align:right;white-space:nowrap}
+.tbl{overflow:auto;max-height:420px;border:1px solid var(--line);border-radius:8px}
+table.d{border-collapse:collapse;width:100%;font-size:12.5px}
+table.d th,table.d td{padding:6px 10px;text-align:left;white-space:nowrap;border-bottom:1px solid var(--line)}
+table.d th{position:sticky;top:0;background:var(--surface);color:var(--tx2);font-weight:600}
+table.d.wrapcell td,table.d.wrapcell th{white-space:normal}
+details summary{cursor:pointer;font-weight:600;font-size:15px}
+#tip{position:fixed;pointer-events:none;z-index:9;background:var(--surface);color:var(--tx);border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.18);border-radius:8px;padding:7px 10px;font-size:12px;display:none;max-width:260px}
+#tip b{display:block;margin-bottom:2px}
+#tip i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
+#state{padding:40px 16px;text-align:center;color:var(--tx2)}
+footer{color:var(--tx2);font-size:12px;margin-top:18px}
+code{background:var(--grid);padding:1px 5px;border-radius:4px}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>Dashboard DASS</h1>
+    <p class="sub" id="src">Memuat data…</p>
+  </div>
+  <div class="actions">
+    <button class="btn" id="reload">Muat ulang data</button>
+    <label class="btn" for="file" style="margin:0">Buka CSV lokal</label>
+    <input type="file" id="file" accept=".csv,text/csv" class="hidden">
+    <button class="btn" id="theme" aria-label="Ganti tema">Tema</button>
+  </div>
+</header>
+<div class="notice" id="notice">Data ini simulasi dan bukan data pasien nyata. Dashboard bukan alat diagnosis atau skrining klinis.</div>
+<div id="state">Memuat data…</div>
+
+<main id="app" class="hidden">
+  <div class="filters">
+    <label>Jenis kelamin<select id="fG"></select></label>
+    <label>Pendidikan<select id="fE"></select></label>
+    <label>Kelompok usia<select id="fA"></select></label>
+    <button class="btn" id="reset" style="align-self:flex-end">Reset filter</button>
+    <div class="count" id="count"></div>
+  </div>
+  <section class="kpis" id="kpis"></section>
+
+  <div class="grid">
+    <section class="card">
+      <h2>Distribusi tingkat keparahan</h2>
+      <p class="cap">Persentase responden per kategori, tiap skala dihitung terpisah</p>
+      <div id="stacks"></div>
+    </section>
+    <section class="card">
+      <h2>Silang kategori depresi dan kecemasan</h2>
+      <p class="cap">Jumlah responden. Makin pekat, makin banyak</p>
+      <div id="heat"></div>
+    </section>
+  </div>
+
+  <div class="grid">
+    <section class="card">
+      <h2>Rata-rata skor menurut kelompok</h2>
+      <p class="cap">Skor dinyatakan sebagai % dari skor maksimum skala (depresi 27, kecemasan 21, stres 40) agar bisa dibandingkan</p>
+      <div class="seg" id="segGroup">
+        <button data-k="usia" aria-pressed="true">Usia</button>
+        <button data-k="gender" aria-pressed="false">Jenis kelamin</button>
+        <button data-k="edu" aria-pressed="false">Pendidikan</button>
+      </div>
+      <div id="cGroup"></div>
+    </section>
+    <section class="card">
+      <h2>Rata-rata skor menurut durasi tidur</h2>
+      <p class="cap">% dari skor maksimum, per rentang jam tidur</p>
+      <div id="cSleep"></div>
+    </section>
+  </div>
+
+  <div class="grid">
+    <section class="card">
+      <h2>Rata-rata skor menurut dukungan sosial</h2>
+      <p class="cap">% dari skor maksimum, per rentang skor dukungan sosial (0–10)</p>
+      <div id="cSupport"></div>
+    </section>
+    <section class="card">
+      <h2>Rujukan kategori skor</h2>
+      <p class="cap">Dari sheet Petunjuk pada file sumber</p>
+      <table class="d wrapcell" style="width:100%">
+        <thead><tr><th>Skala</th><th>Rentang</th><th>Kategori</th></tr></thead>
+        <tbody>
+          <tr><td>Depresi</td><td>0–27</td><td>Minimal 0–4 · Ringan 5–9 · Sedang 10–14 · Sedang-Berat 15–19 · Berat 20–27</td></tr>
+          <tr><td>Kecemasan</td><td>0–21</td><td>Minimal 0–4 · Ringan 5–9 · Sedang 10–14 · Berat 15–21</td></tr>
+          <tr><td>Stres</td><td>0–40</td><td>Rendah 0–13 · Sedang 14–26 · Tinggi 27–40</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <section class="card">
+    <details>
+      <summary>Tabel data (sesuai filter)</summary>
+      <p style="margin:10px 0"><input type="search" id="q" placeholder="Cari ID responden…"> <span class="sub" id="tcount"></span></p>
+      <div class="tbl"><table class="d" id="tbl"></table></div>
+    </details>
+  </section>
+</main>
+<footer>Sumber data diatur di <code>index.html</code> (<code>CONFIG.DATA_URL</code>) atau lewat parameter <code>?src=URL_CSV</code>.</footer>
+</div>
+<div id="tip" role="tooltip"></div>
+
+<script>
+/* ================== KONFIGURASI ==================
+   Ganti DATA_URL ke salah satu:
+   - 'data/data_dass.csv'  (file di repo yang sama, dipakai GitHub Pages)
+   - 'https://raw.githubusercontent.com/USER/REPO/main/data/data_dass.csv'
+   - URL Google Sheets "Publikasikan ke web" format CSV
+   Bisa juga dioverride sementara: index.html?src=URL                       */
+const CONFIG = { DATA_URL: 'data/data_dass.csv' };
+
+const ORD = {
+  D:['Minimal','Ringan','Sedang','Sedang-Berat','Berat'],
+  A:['Minimal','Ringan','Sedang','Berat'],
+  S:['Rendah','Sedang','Tinggi']
+};
+const MAXS = {d:27,a:21,s:40};
+const AGE = [['18–24',18,24],['25–34',25,34],['35–44',35,44],['45+',45,200]];
+const $ = id => document.getElementById(id);
+const nf = new Intl.NumberFormat('id-ID',{maximumFractionDigits:1});
+const nf0 = new Intl.NumberFormat('id-ID');
+let ALL=[], groupKey='usia';
+
+/* ---------- CSV ---------- */
+function parseCSV(t){
+  t=t.replace(/^﻿/,''); const rows=[]; let r=[],c='',q=false;
+  for(let i=0;i<t.length;i++){const ch=t[i];
+    if(q){ if(ch=='"'){ if(t[i+1]=='"'){c+='"';i++} else q=false } else c+=ch }
+    else if(ch=='"') q=true;
+    else if(ch==','){r.push(c);c=''}
+    else if(ch=='\n'){r.push(c);rows.push(r);r=[];c=''}
+    else if(ch!='\r') c+=ch;
+  }
+  if(c!==''||r.length){r.push(c);rows.push(r)}
+  const h=rows.shift().map(x=>x.trim());
+  return rows.filter(x=>x.length>1).map(x=>Object.fromEntries(h.map((k,i)=>[k,x[i]])));
+}
+function norm(o){
+  return {id:o.responden_id, usia:+o.usia, gender:o.jenis_kelamin, edu:o.pendidikan,
+    d:+o.skor_depresi_0_27, a:+o.skor_anxiety_0_21, s:+o.skor_stres_0_40,
+    cD:o.kategori_skor_depresi, cA:o.kategori_skor_anxiety, cS:o.kategori_skor_stres,
+    tidur:+o.durasi_tidur_jam, dukung:+o.dukungan_sosial_0_10};
+}
+
+/* ---------- Load ---------- */
+async function load(){
+  const src = new URLSearchParams(location.search).get('src') || CONFIG.DATA_URL;
+  $('state').textContent='Memuat data…'; $('state').classList.remove('hidden');
+  try{
+    const res = await fetch(src+(src.includes('?')?'&':'?')+'_='+Date.now());
+    if(!res.ok) throw new Error('HTTP '+res.status);
+    const lm = res.headers.get('last-modified');
+    setData(parseCSV(await res.text()), src + (lm?' · diperbarui '+new Date(lm).toLocaleString('id-ID'):''));
+  }catch(e){
+    $('state').innerHTML='Data tidak bisa dimuat dari <code>'+src+'</code> ('+e.message+').<br>Jika halaman dibuka langsung dari komputer (file://), gunakan tombol <b>Buka CSV lokal</b>, atau jalankan lewat GitHub Pages.';
+    $('app').classList.add('hidden');
+  }
+}
+function setData(rows,label){
+  ALL = rows.map(norm).filter(r=>r.id && !isNaN(r.d));
+  if(!ALL.length){ $('state').textContent='File terbaca tetapi tidak ada baris data yang valid. Periksa nama kolom.'; return }
+  $('src').textContent = nf0.format(ALL.length)+' responden · sumber: '+label;
+  $('state').classList.add('hidden'); $('app').classList.remove('hidden');
+  fillFilters(); render();
+}
+$('reload').onclick=load;
+$('file').onchange=e=>{const f=e.target.files[0]; if(!f) return;
+  f.text().then(t=>setData(parseCSV(t),'file lokal '+f.name))};
+
+/* ---------- Filters ---------- */
+function fillFilters(){
+  const opt=(el,vals)=>{const cur=el.value; el.innerHTML='<option value="">Semua</option>'+vals.map(v=>`<option>${v}</option>`).join(''); if(vals.includes(cur)) el.value=cur};
+  opt($('fG'),[...new Set(ALL.map(r=>r.gender))].sort());
+  const eo=['SMA/SMK','Diploma','S1','S2 atau lebih'], es=[...new Set(ALL.map(r=>r.edu))];
+  opt($('fE'),[...eo.filter(x=>es.includes(x)),...es.filter(x=>!eo.includes(x))]);
+  opt($('fA'),AGE.map(a=>a[0]));
+}
+['fG','fE','fA'].forEach(i=>$(i).onchange=render);
+$('reset').onclick=()=>{['fG','fE','fA'].forEach(i=>$(i).value='');render()};
+const ageOf=u=>AGE.find(a=>u>=a[1]&&u<=a[2])?.[0];
+function filtered(){
+  const g=$('fG').value,e=$('fE').value,a=$('fA').value;
+  return ALL.filter(r=>(!g||r.gender===g)&&(!e||r.edu===e)&&(!a||ageOf(r.usia)===a));
+}
+
+/* ---------- Helpers ---------- */
+const mean=(rows,f)=>rows.length?rows.reduce((s,r)=>s+f(r),0)/rows.length:null;
+const tip=$('tip');
+function showTip(ev,html){tip.innerHTML=html;tip.style.display='block';
+  const w=tip.offsetWidth,h=tip.offsetHeight; let x=ev.clientX+14,y=ev.clientY+14;
+  if(x+w>innerWidth-8) x=ev.clientX-w-14; if(y+h>innerHeight-8) y=ev.clientY-h-14;
+  tip.style.left=x+'px'; tip.style.top=y+'px'}
+const hideTip=()=>tip.style.display='none';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---------- KPIs ---------- */
+function kpis(rows){
+  const n=rows.length;
+  const hi=rows.filter(r=>['Sedang-Berat','Berat'].includes(r.cD)).length;
+  const items=[
+    ['Responden',nf0.format(n),'','dari '+nf0.format(ALL.length)+' total'],
+    ['Rata-rata depresi',n?nf.format(mean(rows,r=>r.d)):'–','/ 27',n?nf.format(hi/n*100)+'% kategori sedang-berat atau berat':''],
+    ['Rata-rata kecemasan',n?nf.format(mean(rows,r=>r.a)):'–','/ 21',n?nf.format(rows.filter(r=>r.cA==='Berat').length/n*100)+'% kategori berat':''],
+    ['Rata-rata stres',n?nf.format(mean(rows,r=>r.s)):'–','/ 40',n?nf.format(rows.filter(r=>r.cS==='Tinggi').length/n*100)+'% kategori tinggi':''],
+    ['Durasi tidur',n?nf.format(mean(rows,r=>r.tidur)):'–','jam','rata-rata per malam'],
+    ['Dukungan sosial',n?nf.format(mean(rows,r=>r.dukung)):'–','/ 10','rata-rata skor']
+  ];
+  $('kpis').innerHTML=items.map(i=>`<div class="card kpi"><div class="l">${i[0]}</div><div class="v">${i[1]} <small>${i[2]}</small></div><div class="n">${i[3]}</div></div>`).join('');
+}
+
+/* ---------- Stacked severity ---------- */
+function stacks(rows){
+  const defs=[['Depresi','cD','D'],['Kecemasan','cA','A'],['Stres','cS','S']];
+  $('stacks').innerHTML=defs.map(([title,key,o])=>{
+    const cats=ORD[o], n=rows.length, N=cats.length;
+    const cnt=cats.map(c=>rows.filter(r=>r[key]===c).length);
+    const segs=cats.map((c,i)=>{const p=n?cnt[i]/n*100:0; if(!p) return '';
+      const dark=false;
+      return `<div style="width:${p}%;background:var(--r${N}-${i+1})" data-t="${esc(title)}|${c}|${cnt[i]}|${p}">${p>=7?nf.format(p)+'%':''}</div>`}).join('');
+    const leg=cats.map((c,i)=>`<span><i style="background:var(--r${N}-${i+1})"></i>${c} (${nf0.format(cnt[i])})</span>`).join('');
+    return `<div class="stack"><div class="t">${title}<span>${nf0.format(n)} responden</span></div><div class="bar">${segs}</div><div class="legend" style="margin:6px 0 0">${leg}</div></div>`;
+  }).join('');
+  document.querySelectorAll('#stacks .bar div').forEach(d=>{
+    const [t,c,k,p]=d.dataset.t.split('|');
+    d.onmousemove=e=>showTip(e,`<b>${t}: ${c}</b>${nf0.format(k)} responden (${nf.format(p)}%)`);
+    d.onmouseleave=hideTip;
+  });
+  // teks pada sisi terang (tema gelap) dibuat gelap
+  const dk=document.documentElement.dataset.theme==='dark'||(!document.documentElement.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches);
+  document.querySelectorAll('#stacks .bar div').forEach(d=>{
+    const bg=getComputedStyle(d).backgroundColor.match(/\d+/g).map(Number);
+    const L=(0.2126*bg[0]+0.7152*bg[1]+0.0722*bg[2])/255; d.classList.toggle('dk',L>0.6)});
+}
+
+/* ---------- Heatmap ---------- */
+function heat(rows){
+  const cs=getComputedStyle(document.documentElement);
+  const hex=h=>{h=h.trim().replace('#','');return [0,2,4].map(i=>parseInt(h.substr(i,2),16))};
+  const c0=hex(cs.getPropertyValue('--hm0')), c1=hex(cs.getPropertyValue('--hm1'));
+  const M=ORD.D.map(d=>ORD.A.map(a=>rows.filter(r=>r.cD===d&&r.cA===a).length));
+  const mx=Math.max(1,...M.flat());
+  let h='<table class="hm"><thead><tr><th></th>'+ORD.A.map(a=>`<th>${a}</th>`).join('')+'</tr></thead><tbody>';
+  ORD.D.forEach((d,i)=>{h+=`<tr><th class="r">${d}</th>`;
+    ORD.A.forEach((a,j)=>{const v=M[i][j], t=Math.sqrt(v/mx);
+      const c=c0.map((x,k)=>Math.round(x+(c1[k]-x)*t)), L=(0.2126*c[0]+0.7152*c[1]+0.0722*c[2])/255;
+      h+=`<td style="background:rgb(${c});color:${L>0.55?'#111':'#fff'}" data-v="${v}" data-d="${d}" data-a="${a}">${nf0.format(v)}</td>`});
+    h+='</tr>'});
+  h+='</tbody></table><p class="cap" style="margin:8px 0 0">Baris: kategori depresi · Kolom: kategori kecemasan</p>';
+  $('heat').innerHTML=h;
+  document.querySelectorAll('#heat td').forEach(td=>{
+    td.onmousemove=e=>showTip(e,`<b>Depresi ${td.dataset.d} × Kecemasan ${td.dataset.a}</b>${nf0.format(td.dataset.v)} responden (${rows.length?nf.format(td.dataset.v/rows.length*100):0}%)`);
+    td.onmouseleave=hideTip});
+}
+
+/* ---------- XY chart (bar / line) ---------- */
+const SERIES=[['Depresi','d','--s1'],['Kecemasan','a','--s2'],['Stres','s','--s3']];
+function seriesFor(groups){ // groups: [[label, rows]]
+  return SERIES.map(([name,k,col])=>({name,col,
+    vals:groups.map(([,rs])=>rs.length?mean(rs,r=>r[k])/MAXS[k]*100:null),
+    raw:groups.map(([,rs])=>rs.length?mean(rs,r=>r[k]):null),
+    max:MAXS[k]}));
+}
+const roundBar=(x,y,w,h,r)=>{r=Math.min(r,w/2,h);return `M${x},${y+h}V${y+r}Q${x},${y} ${x+r},${y}H${x+w-r}Q${x+w},${y} ${x+w},${y+r}V${y+h}Z`};
+function xy(el,type,cats,ns,series){
+  const W=Math.max(280,el.clientWidth||520),H=250,m={l:40,r:10,t:8,b:28},iw=W-m.l-m.r,ih=H-m.t-m.b;
+  const mx=Math.max(10,Math.ceil(Math.max(...series.flatMap(s=>s.vals.filter(v=>v!=null)),1)/10)*10);
+  const y=v=>m.t+ih-(v/mx)*ih, bw=iw/cats.length, cx=i=>m.l+bw*i+bw/2;
+  let s=`<div class="legend">${series.map(q=>`<span><i style="background:var(${q.col})"></i>${q.name}</span>`).join('')}</div>`;
+  s+=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Grafik ${type==='bar'?'batang':'garis'} rata-rata skor per kelompok">`;
+  for(let t=0;t<=4;t++){const v=mx/4*t,yy=y(v);
+    s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${yy}" y2="${yy}" stroke="var(--grid)"/><text x="${m.l-6}" y="${yy+4}" text-anchor="end">${nf.format(v)}%</text>`}
+  cats.forEach((c,i)=>s+=`<text x="${cx(i)}" y="${H-9}" text-anchor="middle">${esc(c)}</text>`);
+  s+='<g id="hl"></g>';
+  if(type==='bar'){
+    const k=series.length, bwid=Math.min(26,(bw*0.78-2*(k-1))/k);
+    series.forEach((q,si)=>q.vals.forEach((v,i)=>{ if(v==null) return;
+      const x=cx(i)-(k*bwid+2*(k-1))/2+si*(bwid+2);
+      s+=`<path d="${roundBar(x,y(v),bwid,y(0)-y(v),4)}" fill="var(${q.col})"/>`}));
+  }else{
+    series.forEach(q=>{ let d='';q.vals.forEach((v,i)=>{ if(v==null) return; d+=(d?'L':'M')+cx(i)+','+y(v)});
+      s+=`<path d="${d}" fill="none" stroke="var(${q.col})" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+      q.vals.forEach((v,i)=>{ if(v!=null) s+=`<circle cx="${cx(i)}" cy="${y(v)}" r="4" fill="var(${q.col})" stroke="var(--surface)" stroke-width="2"/>`})});
+  }
+  s+=`<line id="xh" y1="${m.t}" y2="${m.t+ih}" stroke="var(--tx2)" stroke-dasharray="3 3" style="display:none"/>`;
+  cats.forEach((c,i)=>s+=`<rect class="hit" data-i="${i}" x="${m.l+bw*i}" y="${m.t}" width="${bw}" height="${ih+m.b}" fill="transparent"/>`);
+  s+='</svg>';
+  el.innerHTML=s;
+  const xh=el.querySelector('#xh'),hl=el.querySelector('#hl');
+  el.querySelectorAll('.hit').forEach(r=>{
+    const i=+r.dataset.i;
+    r.onmousemove=e=>{
+      if(type==='line'){xh.setAttribute('x1',cx(i));xh.setAttribute('x2',cx(i));xh.style.display=''}
+      else hl.innerHTML=`<rect x="${m.l+bw*i}" y="${m.t}" width="${bw}" height="${ih}" fill="var(--grid)" opacity=".6"/>`;
+      showTip(e,`<b>${esc(cats[i])} · n=${nf0.format(ns[i])}</b>`+series.map(q=>q.vals[i]==null?'':
+        `<div><i style="background:var(${q.col})"></i>${q.name}: ${nf.format(q.vals[i])}% (skor ${nf.format(q.raw[i])}/${q.max})</div>`).join(''))};
+    r.onmouseleave=()=>{xh.style.display='none';hl.innerHTML='';hideTip()};
+  });
+}
+function groupChart(rows){
+  let groups;
+  if(groupKey==='usia') groups=AGE.map(a=>[a[0],rows.filter(r=>r.usia>=a[1]&&r.usia<=a[2])]);
+  else{const k=groupKey, order=k==='edu'?['SMA/SMK','Diploma','S1','S2 atau lebih']:[];
+    const vals=[...new Set(ALL.map(r=>r[k]))].sort((a,b)=>{const ia=order.indexOf(a),ib=order.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib)||a.localeCompare(b)});
+    groups=vals.map(v=>[v,rows.filter(r=>r[k]===v)])}
+  xy($('cGroup'),'bar',groups.map(g=>g[0]),groups.map(g=>g[1].length),seriesFor(groups));
+}
+function bucketChart(el,rows,f,defs){
+  const groups=defs.map(([l,lo,hi])=>[l,rows.filter(r=>f(r)>=lo&&f(r)<hi)]);
+  xy(el,'line',groups.map(g=>g[0]),groups.map(g=>g[1].length),seriesFor(groups));
+}
+document.querySelectorAll('#segGroup button').forEach(b=>b.onclick=()=>{
+  groupKey=b.dataset.k;document.querySelectorAll('#segGroup button').forEach(x=>x.setAttribute('aria-pressed',x===b));groupChart(filtered())});
+
+/* ---------- Table ---------- */
+function table(rows){
+  const q=$('q').value.trim().toLowerCase(), r=q?rows.filter(x=>x.id.toLowerCase().includes(q)):rows, show=r.slice(0,200);
+  $('tcount').textContent=`Menampilkan ${nf0.format(show.length)} dari ${nf0.format(r.length)} baris`;
+  $('tbl').innerHTML='<thead><tr><th>ID</th><th>Usia</th><th>Jenis kelamin</th><th>Pendidikan</th><th>Depresi</th><th>Kecemasan</th><th>Stres</th><th>Tidur (jam)</th><th>Dukungan</th></tr></thead><tbody>'+
+   show.map(x=>`<tr><td>${esc(x.id)}</td><td>${x.usia}</td><td>${esc(x.gender)}</td><td>${esc(x.edu)}</td><td>${x.d} · ${esc(x.cD)}</td><td>${x.a} · ${esc(x.cA)}</td><td>${x.s} · ${esc(x.cS)}</td><td>${x.tidur}</td><td>${x.dukung}</td></tr>`).join('')+'</tbody>';
+}
+$('q').oninput=()=>table(filtered());
+
+/* ---------- Render ---------- */
+function render(){
+  const rows=filtered();
+  $('count').textContent=nf0.format(rows.length)+' dari '+nf0.format(ALL.length)+' responden';
+  kpis(rows); stacks(rows); heat(rows); groupChart(rows);
+  bucketChart($('cSleep'),rows,r=>r.tidur,[['<5 jam',0,5],['5–6',5,6],['6–7',6,7],['7–8',7,8],['≥8 jam',8,99]]);
+  bucketChart($('cSupport'),rows,r=>r.dukung,[['0–2',0,3],['3–4',3,5],['5–6',5,7],['7–8',7,9],['9–10',9,11]]);
+  table(rows);
+}
+let rt; new ResizeObserver(()=>{clearTimeout(rt);rt=setTimeout(()=>ALL.length&&render(),120)}).observe(document.body);
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',()=>ALL.length&&render());
+
+/* ---------- Theme ---------- */
+try{const t=localStorage.getItem('dass-theme'); if(t) document.documentElement.dataset.theme=t}catch(e){}
+$('theme').onclick=()=>{const d=document.documentElement,
+  dark=d.dataset.theme==='dark'||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches);
+  d.dataset.theme=dark?'light':'dark'; try{localStorage.setItem('dass-theme',d.dataset.theme)}catch(e){} ALL.length&&render()};
+
+load();
+</script>
+</body>
+</html>
