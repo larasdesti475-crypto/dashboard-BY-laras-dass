@@ -61,3 +61,11 @@ Atau buka `index.html` langsung lalu pakai tombol **Buka CSV lokal**.
 
 Jika nanti dipakai untuk data responden asli, jangan publikasikan repo atau Sheet secara publik.
 Gunakan repo privat, hapus identitas responden, dan ikuti persetujuan etik penelitian.
+
+## Analisis Tugas Besar (ML & XAI)
+
+Analisis statistik dan machine learning untuk skrining stres Gen Z dan Milenial
+ada di folder [`analisis-tubes/`](analisis-tubes/), berisi script Python, hasil olahan Excel,
+grafik, dan laporan lengkap. Analisis ini memakai data yang sama dengan dashboard
+(`data/data_dass.csv`).
+
