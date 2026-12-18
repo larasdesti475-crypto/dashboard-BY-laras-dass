@@ -1,0 +1,390 @@
+responden_id,generasi,jenis_kelamin,skor_stres_0_40,stres_tinggi,pred_Majority,pred_Aturan,pred_LR,pred_RF,pred_SVM,pred_MLP,prob_LR
+SIM-0663,Milenial (30-45),Perempuan,33,1,0,1,1,1,1,1,0.931
+SIM-1809,Milenial (30-45),Laki-laki,22,0,0,0,0,0,0,0,0.1407
+SIM-1498,Milenial (30-45),Perempuan,28,1,0,0,0,0,0,0,0.1936
+SIM-1480,Gen Z (18-29),Tidak ingin menyebutkan,12,0,0,0,0,0,0,0,0.342
+SIM-1786,Milenial (30-45),Laki-laki,14,0,0,0,0,0,0,0,0.3034
+SIM-0056,Milenial (30-45),Perempuan,14,0,0,0,0,0,0,0,0.2063
+SIM-0371,Gen Z (18-29),Laki-laki,19,0,0,1,1,1,1,1,0.8205
+SIM-1063,Milenial (30-45),Laki-laki,29,1,0,0,1,0,1,1,0.5675
+SIM-1555,Gen Z (18-29),Perempuan,25,0,0,0,1,1,1,0,0.5635
+SIM-0571,Milenial (30-45),Perempuan,34,1,0,1,1,1,1,1,0.7993
+SIM-1578,Milenial (30-45),Perempuan,27,1,0,1,1,1,1,1,0.7713
+SIM-0669,Milenial (30-45),Perempuan,9,0,0,0,0,0,0,0,0.3548
+SIM-1016,Milenial (30-45),Perempuan,22,0,0,0,0,0,0,0,0.3018
+SIM-0877,Gen Z (18-29),Laki-laki,33,1,0,0,0,1,1,0,0.4641
+SIM-0642,Milenial (30-45),Perempuan,9,0,0,0,0,0,0,0,0.1165
+SIM-0563,Milenial (30-45),Laki-laki,21,0,0,0,0,0,0,0,0.3164
+SIM-1805,Gen Z (18-29),Laki-laki,23,0,0,1,1,1,1,1,0.785
+SIM-0256,Gen Z (18-29),Perempuan,29,1,0,1,1,1,1,0,0.7266
+SIM-1242,Milenial (30-45),Perempuan,22,0,0,0,0,0,0,0,0.3668
+SIM-1967,Gen Z (18-29),Perempuan,23,0,0,0,1,0,1,0,0.5309
+SIM-1087,Milenial (30-45),Laki-laki,9,0,0,0,0,0,0,0,0.1628
+SIM-0960,Gen Z (18-29),Perempuan,22,0,0,0,0,0,0,0,0.2648
+SIM-0562,Milenial (30-45),Perempuan,25,0,0,0,0,0,0,0,0.3185
+SIM-1383,Gen Z (18-29),Perempuan,25,0,0,0,0,0,0,0,0.1048
+SIM-1639,Gen Z (18-29),Perempuan,24,0,0,1,1,1,1,1,0.9573
+SIM-1159,Milenial (30-45),Perempuan,26,0,0,0,1,1,0,0,0.5258
+SIM-0499,Milenial (30-45),Laki-laki,28,1,0,1,1,1,1,1,0.8623
+SIM-0203,Milenial (30-45),Laki-laki,8,0,0,0,0,0,0,0,0.3748
+SIM-1834,Milenial (30-45),Laki-laki,15,0,0,0,1,1,1,0,0.6497
+SIM-1266,Milenial (30-45),Perempuan,29,1,0,0,0,0,0,0,0.0982
+SIM-1949,Gen Z (18-29),Perempuan,10,0,0,0,0,0,0,0,0.2487
+SIM-1568,Milenial (30-45),Laki-laki,18,0,0,1,0,0,0,0,0.3673
+SIM-0167,Milenial (30-45),Perempuan,16,0,0,0,0,0,0,0,0.3703
+SIM-0323,Milenial (30-45),Laki-laki,14,0,0,0,0,0,0,0,0.0772
+SIM-1446,Milenial (30-45),Perempuan,24,0,0,0,0,0,0,0,0.4417
+SIM-0219,Milenial (30-45),Perempuan,35,1,0,1,1,1,1,1,0.8066
+SIM-0462,Gen Z (18-29),Laki-laki,22,0,0,0,0,0,1,0,0.4469
+SIM-0784,Milenial (30-45),Laki-laki,28,1,0,1,1,1,1,1,0.852
+SIM-1110,Milenial (30-45),Perempuan,29,1,0,1,1,1,1,1,0.937
+SIM-1869,Gen Z (18-29),Perempuan,34,1,0,1,1,1,1,1,0.7786
+SIM-0481,Milenial (30-45),Laki-laki,13,0,0,0,0,0,0,0,0.017
+SIM-1156,Milenial (30-45),Tidak ingin menyebutkan,27,1,0,0,1,1,0,1,0.6652
+SIM-1384,Milenial (30-45),Perempuan,22,0,0,0,0,0,0,0,0.299
+SIM-1424,Gen Z (18-29),Perempuan,25,0,0,1,1,1,1,1,0.6548
+SIM-1381,Gen Z (18-29),Perempuan,24,0,0,1,1,1,1,1,0.785
+SIM-1741,Milenial (30-45),Perempuan,20,0,0,0,0,0,0,0,0.0632
+SIM-0907,Milenial (30-45),Perempuan,11,0,0,0,0,0,0,0,0.1033
+SIM-0192,Milenial (30-45),Perempuan,25,0,0,1,1,1,1,1,0.7826
+SIM-0550,Gen Z (18-29),Laki-laki,28,1,0,1,1,1,1,1,0.7391
+SIM-1963,Milenial (30-45),Laki-laki,34,1,0,1,1,1,1,1,0.861
+SIM-1018,Milenial (30-45),Perempuan,22,0,0,0,0,0,0,0,0.0804
+SIM-0628,Milenial (30-45),Laki-laki,25,0,0,0,0,0,1,0,0.4278
+SIM-1606,Milenial (30-45),Laki-laki,19,0,0,0,0,0,0,0,0.3982
+SIM-1283,Gen Z (18-29),Laki-laki,18,0,0,0,0,0,0,0,0.0358
+SIM-0677,Gen Z (18-29),Laki-laki,19,0,0,0,0,0,0,0,0.4175
+SIM-1537,Gen Z (18-29),Perempuan,16,0,0,0,0,0,0,0,0.1942
+SIM-1706,Milenial (30-45),Laki-laki,9,0,0,0,0,0,0,0,0.0858
+SIM-0008,Gen Z (18-29),Perempuan,28,1,0,1,1,1,1,0,0.5388
+SIM-0722,Gen Z (18-29),Laki-laki,18,0,0,0,1,0,1,0,0.5213
+SIM-0734,Milenial (30-45),Laki-laki,37,1,0,0,1,0,0,0,0.5567
+SIM-1888,Gen Z (18-29),Perempuan,12,0,0,0,0,0,0,0,0.0644
+SIM-0381,Milenial (30-45),Perempuan,25,0,0,0,0,0,0,0,0.298
+SIM-1170,Milenial (30-45),Laki-laki,28,1,0,1,1,1,1,0,0.5625
+SIM-0885,Gen Z (18-29),Laki-laki,9,0,0,0,0,0,0,0,0.1566
+SIM-0283,Milenial (30-45),Laki-laki,15,0,0,0,0,0,0,0,0.2533
+SIM-1760,Gen Z (18-29),Perempuan,27,1,0,0,0,0,0,0,0.2185
+SIM-0997,Gen Z (18-29),Laki-laki,19,0,0,0,0,0,0,0,0.1604
+SIM-1280,Gen Z (18-29),Laki-laki,18,0,0,0,0,0,0,0,0.1754
+SIM-0276,Gen Z (18-29),Perempuan,5,0,0,0,0,0,0,0,0.1454
+SIM-0780,Milenial (30-45),Laki-laki,21,0,0,1,0,0,0,0,0.2939
+SIM-0675,Gen Z (18-29),Laki-laki,21,0,0,1,1,1,1,0,0.7436
+SIM-1663,Gen Z (18-29),Laki-laki,4,0,0,0,0,0,0,0,0.0235
+SIM-1561,Gen Z (18-29),Perempuan,16,0,0,0,0,0,0,0,0.4965
+SIM-0151,Gen Z (18-29),Perempuan,32,1,0,1,1,1,1,1,0.8872
+SIM-1626,Gen Z (18-29),Perempuan,22,0,0,0,0,0,0,0,0.2643
+SIM-1838,Milenial (30-45),Laki-laki,16,0,0,0,0,0,0,0,0.4513
+SIM-1326,Milenial (30-45),Perempuan,26,0,0,0,0,0,0,0,0.3233
+SIM-1807,Milenial (30-45),Perempuan,32,1,0,1,1,1,0,0,0.5169
+SIM-1268,Milenial (30-45),Perempuan,6,0,0,0,0,0,0,0,0.1365
+SIM-1771,Milenial (30-45),Perempuan,24,0,0,0,0,0,0,0,0.3442
+SIM-0457,Gen Z (18-29),Perempuan,29,1,0,1,1,1,1,0,0.78
+SIM-0891,Milenial (30-45),Laki-laki,23,0,0,1,1,1,1,1,0.8314
+SIM-1876,Milenial (30-45),Laki-laki,30,1,0,1,1,1,1,1,0.7839
+SIM-1692,Milenial (30-45),Perempuan,33,1,0,1,1,1,1,1,0.6317
+SIM-1669,Gen Z (18-29),Perempuan,22,0,0,0,0,0,0,0,0.365
+SIM-1672,Gen Z (18-29),Perempuan,15,0,0,0,1,1,1,0,0.7788
+SIM-0425,Gen Z (18-29),Laki-laki,21,0,0,0,0,0,0,0,0.2754
+SIM-1490,Milenial (30-45),Perempuan,20,0,0,0,0,0,0,0,0.2419
+SIM-1305,Gen Z (18-29),Perempuan,24,0,0,0,1,1,1,1,0.6578
+SIM-0544,Milenial (30-45),Perempuan,26,0,0,1,1,1,1,1,0.8874
+SIM-0528,Gen Z (18-29),Perempuan,31,1,0,1,1,1,1,1,0.8282
+SIM-1040,Milenial (30-45),Laki-laki,27,1,0,0,0,0,0,0,0.2957
+SIM-1206,Milenial (30-45),Perempuan,28,1,0,1,1,1,1,1,0.861
+SIM-1240,Gen Z (18-29),Laki-laki,29,1,0,1,1,1,1,1,0.7587
+SIM-1779,Gen Z (18-29),Laki-laki,29,1,0,0,1,1,1,1,0.538
+SIM-0912,Gen Z (18-29),Laki-laki,31,1,0,0,1,1,1,0,0.6318
+SIM-0261,Milenial (30-45),Perempuan,22,0,0,1,1,1,1,1,0.7893
+SIM-0576,Milenial (30-45),Laki-laki,21,0,0,0,0,0,0,0,0.2482
+SIM-0200,Milenial (30-45),Laki-laki,22,0,0,0,1,0,0,0,0.5191
+SIM-1468,Milenial (30-45),Laki-laki,31,1,0,0,1,1,1,0,0.7515
+SIM-0088,Milenial (30-45),Laki-laki,20,0,0,0,0,0,0,0,0.4093
+SIM-1695,Gen Z (18-29),Perempuan,25,0,0,0,0,0,0,0,0.2487
+SIM-1979,Gen Z (18-29),Laki-laki,36,1,0,1,1,1,1,1,0.7944
+SIM-1861,Gen Z (18-29),Perempuan,16,0,0,1,0,0,0,0,0.3047
+SIM-0324,Milenial (30-45),Perempuan,19,0,0,0,0,0,0,0,0.2108
+SIM-1363,Gen Z (18-29),Tidak ingin menyebutkan,27,1,0,1,1,1,1,1,0.6092
+SIM-1964,Milenial (30-45),Laki-laki,21,0,0,1,1,1,1,0,0.6425
+SIM-0998,Milenial (30-45),Tidak ingin menyebutkan,23,0,0,0,0,0,0,0,0.2079
+SIM-0521,Milenial (30-45),Perempuan,30,1,0,0,1,1,0,0,0.5609
+SIM-0299,Gen Z (18-29),Laki-laki,21,0,0,0,0,0,0,0,0.2008
+SIM-1977,Milenial (30-45),Laki-laki,14,0,0,0,0,0,0,0,0.0928
+SIM-0004,Milenial (30-45),Laki-laki,25,0,0,0,0,0,0,0,0.172
+SIM-0807,Gen Z (18-29),Perempuan,25,0,0,0,0,0,0,0,0.2683
+SIM-0577,Milenial (30-45),Perempuan,23,0,0,1,1,0,1,0,0.5952
+SIM-1135,Milenial (30-45),Perempuan,16,0,0,0,1,0,1,0,0.5365
+SIM-0945,Gen Z (18-29),Perempuan,19,0,0,0,0,0,0,0,0.3199
+SIM-0255,Gen Z (18-29),Perempuan,35,1,0,0,0,0,0,0,0.177
+SIM-1484,Milenial (30-45),Laki-laki,20,0,0,0,0,0,0,0,0.2184
+SIM-1398,Milenial (30-45),Perempuan,35,1,0,0,1,0,0,0,0.5056
+SIM-0314,Gen Z (18-29),Perempuan,25,0,0,0,0,0,0,0,0.154
+SIM-0356,Gen Z (18-29),Laki-laki,25,0,0,0,1,1,1,0,0.5422
+SIM-0581,Milenial (30-45),Laki-laki,7,0,0,0,0,0,0,0,0.176
+SIM-1055,Gen Z (18-29),Laki-laki,17,0,0,0,0,0,0,0,0.1908
+SIM-1097,Milenial (30-45),Tidak ingin menyebutkan,32,1,0,1,1,1,0,1,0.9115
+SIM-0158,Milenial (30-45),Tidak ingin menyebutkan,22,0,0,0,1,1,1,0,0.5442
+SIM-1556,Milenial (30-45),Perempuan,11,0,0,1,1,1,1,0,0.7592
+SIM-1112,Gen Z (18-29),Perempuan,36,1,0,0,1,0,0,0,0.5041
+SIM-1488,Milenial (30-45),Perempuan,23,0,0,0,0,0,0,0,0.2383
+SIM-1489,Gen Z (18-29),Perempuan,26,0,0,0,1,1,1,0,0.6121
+SIM-1270,Gen Z (18-29),Perempuan,16,0,0,1,0,1,0,0,0.4978
+SIM-0026,Gen Z (18-29),Perempuan,13,0,0,0,0,0,0,0,0.2129
+SIM-0909,Milenial (30-45),Laki-laki,28,1,0,0,0,0,0,1,0.3855
+SIM-1297,Gen Z (18-29),Perempuan,27,1,0,0,1,1,1,0,0.5755
+SIM-0279,Milenial (30-45),Perempuan,14,0,0,0,0,0,0,0,0.1859
+SIM-1828,Gen Z (18-29),Laki-laki,39,1,0,1,1,0,0,0,0.6157
+SIM-0829,Gen Z (18-29),Laki-laki,14,0,0,0,0,0,0,0,0.1743
+SIM-0234,Milenial (30-45),Laki-laki,34,1,0,1,0,0,0,0,0.3947
+SIM-1982,Milenial (30-45),Laki-laki,40,1,0,0,1,0,0,0,0.5586
+SIM-0034,Milenial (30-45),Perempuan,19,0,0,1,1,1,1,1,0.7244
+SIM-1093,Milenial (30-45),Laki-laki,31,1,0,0,0,0,0,0,0.2494
+SIM-1940,Gen Z (18-29),Laki-laki,25,0,0,1,1,1,1,1,0.8893
+SIM-1331,Milenial (30-45),Laki-laki,30,1,0,1,1,1,1,0,0.8692
+SIM-0680,Milenial (30-45),Laki-laki,30,1,0,0,1,1,1,0,0.5097
+SIM-0966,Gen Z (18-29),Laki-laki,7,0,0,0,0,0,0,0,0.0408
+SIM-1694,Gen Z (18-29),Perempuan,18,0,0,0,0,0,0,0,0.122
+SIM-1560,Gen Z (18-29),Perempuan,33,1,0,1,1,1,1,1,0.8844
+SIM-1346,Milenial (30-45),Perempuan,21,0,0,1,0,0,0,0,0.3917
+SIM-1847,Milenial (30-45),Perempuan,7,0,0,0,0,0,0,0,0.1626
+SIM-0296,Milenial (30-45),Perempuan,25,0,0,0,1,1,1,0,0.6187
+SIM-1589,Milenial (30-45),Laki-laki,27,1,0,0,1,0,1,0,0.5249
+SIM-0568,Milenial (30-45),Perempuan,30,1,0,0,0,0,0,0,0.2405
+SIM-0211,Gen Z (18-29),Perempuan,12,0,0,0,0,0,0,0,0.1732
+SIM-0745,Gen Z (18-29),Perempuan,10,0,0,0,0,0,0,0,0.0649
+SIM-1709,Milenial (30-45),Laki-laki,20,0,0,0,0,0,0,0,0.3172
+SIM-1808,Gen Z (18-29),Perempuan,30,1,0,1,1,1,1,1,0.8071
+SIM-0398,Gen Z (18-29),Laki-laki,24,0,0,1,1,0,0,0,0.5685
+SIM-0580,Gen Z (18-29),Perempuan,30,1,0,1,1,1,1,1,0.7406
+SIM-1306,Gen Z (18-29),Perempuan,24,0,0,1,0,0,0,0,0.4595
+SIM-0915,Milenial (30-45),Laki-laki,40,1,0,0,1,1,1,0,0.6125
+SIM-0301,Milenial (30-45),Laki-laki,27,1,0,0,0,0,0,0,0.4152
+SIM-0656,Milenial (30-45),Perempuan,16,0,0,0,0,0,0,0,0.1403
+SIM-0920,Milenial (30-45),Laki-laki,30,1,0,1,1,1,1,1,0.7993
+SIM-0273,Gen Z (18-29),Laki-laki,26,0,0,0,0,0,0,0,0.4295
+SIM-1408,Gen Z (18-29),Perempuan,0,0,0,0,0,0,0,0,0.2209
+SIM-0059,Gen Z (18-29),Perempuan,13,0,0,0,0,0,0,0,0.0386
+SIM-1740,Gen Z (18-29),Laki-laki,25,0,0,0,1,1,1,0,0.5212
+SIM-0857,Gen Z (18-29),Perempuan,22,0,0,0,0,0,0,0,0.2396
+SIM-1647,Milenial (30-45),Laki-laki,17,0,0,0,0,0,0,0,0.042
+SIM-0246,Milenial (30-45),Laki-laki,36,1,0,0,0,0,0,0,0.1944
+SIM-0621,Gen Z (18-29),Laki-laki,18,0,0,0,0,0,0,0,0.2396
+SIM-1048,Milenial (30-45),Perempuan,12,0,0,0,0,0,0,0,0.0751
+SIM-0652,Gen Z (18-29),Perempuan,30,1,0,0,0,0,1,0,0.4867
+SIM-0988,Milenial (30-45),Perempuan,23,0,0,0,1,1,1,1,0.6072
+SIM-0573,Gen Z (18-29),Perempuan,21,0,0,0,1,1,1,0,0.6709
+SIM-0128,Milenial (30-45),Laki-laki,22,0,0,0,1,1,1,0,0.5045
+SIM-0816,Milenial (30-45),Perempuan,38,1,0,1,1,1,1,1,0.7619
+SIM-0125,Gen Z (18-29),Laki-laki,25,0,0,1,1,1,1,1,0.6055
+SIM-1071,Milenial (30-45),Perempuan,34,1,0,1,0,0,0,0,0.4401
+SIM-1879,Gen Z (18-29),Perempuan,25,0,0,1,1,1,1,1,0.8805
+SIM-0681,Gen Z (18-29),Laki-laki,26,0,0,0,0,0,0,0,0.1568
+SIM-0555,Milenial (30-45),Perempuan,24,0,0,1,0,1,0,0,0.4123
+SIM-1883,Gen Z (18-29),Laki-laki,16,0,0,0,0,0,0,0,0.1373
+SIM-0584,Gen Z (18-29),Perempuan,22,0,0,0,0,0,0,0,0.4423
+SIM-1149,Milenial (30-45),Laki-laki,26,0,0,0,0,0,0,0,0.4634
+SIM-1780,Milenial (30-45),Perempuan,20,0,0,1,1,1,1,1,0.5913
+SIM-1525,Milenial (30-45),Laki-laki,31,1,0,1,1,1,1,1,0.8115
+SIM-1546,Milenial (30-45),Laki-laki,16,0,0,0,0,0,0,0,0.0572
+SIM-1948,Gen Z (18-29),Perempuan,25,0,0,0,0,0,0,0,0.1169
+SIM-0133,Gen Z (18-29),Perempuan,9,0,0,0,0,0,0,0,0.2917
+SIM-1868,Gen Z (18-29),Perempuan,33,1,0,1,1,1,1,0,0.6718
+SIM-1724,Milenial (30-45),Perempuan,15,0,0,0,0,0,0,0,0.0829
+SIM-0390,Milenial (30-45),Tidak ingin menyebutkan,21,0,0,0,1,1,0,1,0.7247
+SIM-1144,Gen Z (18-29),Perempuan,28,1,0,0,0,0,0,0,0.3138
+SIM-0864,Milenial (30-45),Perempuan,29,1,0,0,1,1,1,1,0.6548
+SIM-1541,Gen Z (18-29),Perempuan,19,0,0,0,0,0,0,0,0.1113
+SIM-0377,Gen Z (18-29),Laki-laki,29,1,0,1,1,1,1,1,0.6828
+SIM-1926,Gen Z (18-29),Laki-laki,29,1,0,0,1,1,1,0,0.5265
+SIM-1657,Gen Z (18-29),Perempuan,30,1,0,0,0,0,0,0,0.3684
+SIM-0237,Gen Z (18-29),Perempuan,31,1,0,1,1,1,1,0,0.7991
+SIM-1682,Milenial (30-45),Laki-laki,19,0,0,0,0,0,1,0,0.3372
+SIM-0052,Gen Z (18-29),Laki-laki,13,0,0,0,0,0,0,0,0.0854
+SIM-1209,Milenial (30-45),Perempuan,15,0,0,0,1,1,1,0,0.701
+SIM-0284,Gen Z (18-29),Perempuan,23,0,0,0,1,1,1,0,0.6095
+SIM-0177,Gen Z (18-29),Perempuan,18,0,0,0,0,1,1,0,0.4894
+SIM-0938,Gen Z (18-29),Laki-laki,23,0,0,0,0,0,0,0,0.1387
+SIM-0263,Milenial (30-45),Perempuan,19,0,0,0,0,0,0,0,0.1389
+SIM-0208,Gen Z (18-29),Laki-laki,13,0,0,0,0,0,0,0,0.1448
+SIM-1945,Gen Z (18-29),Laki-laki,24,0,0,1,0,1,1,0,0.4944
+SIM-1795,Gen Z (18-29),Perempuan,19,0,0,0,0,0,0,0,0.158
+SIM-0959,Milenial (30-45),Perempuan,15,0,0,0,0,0,0,0,0.0401
+SIM-1653,Milenial (30-45),Perempuan,18,0,0,0,1,1,1,0,0.5488
+SIM-0121,Milenial (30-45),Laki-laki,15,0,0,0,0,0,0,0,0.0443
+SIM-0027,Gen Z (18-29),Laki-laki,28,1,0,1,1,1,1,0,0.8022
+SIM-0965,Milenial (30-45),Laki-laki,28,1,0,1,0,0,0,0,0.3981
+SIM-0188,Milenial (30-45),Perempuan,11,0,0,0,0,0,0,0,0.0447
+SIM-0145,Gen Z (18-29),Perempuan,17,0,0,0,0,0,0,0,0.0632
+SIM-0339,Milenial (30-45),Perempuan,23,0,0,0,0,0,1,0,0.4358
+SIM-0788,Gen Z (18-29),Perempuan,32,1,0,1,1,1,1,1,0.7602
+SIM-1730,Gen Z (18-29),Perempuan,36,1,0,1,1,1,1,1,0.8769
+SIM-0733,Gen Z (18-29),Perempuan,29,1,0,0,0,0,0,0,0.3236
+SIM-1836,Milenial (30-45),Laki-laki,22,0,0,0,0,0,0,0,0.1344
+SIM-0714,Milenial (30-45),Laki-laki,24,0,0,1,1,1,1,1,0.5771
+SIM-0790,Milenial (30-45),Laki-laki,15,0,0,0,1,1,1,1,0.7345
+SIM-1223,Milenial (30-45),Laki-laki,27,1,0,0,1,1,1,0,0.6165
+SIM-0948,Milenial (30-45),Laki-laki,33,1,0,1,1,1,1,1,0.8792
+SIM-0797,Gen Z (18-29),Laki-laki,25,0,0,0,0,0,0,0,0.3202
+SIM-0494,Gen Z (18-29),Laki-laki,29,1,0,1,1,1,1,1,0.7378
+SIM-1631,Milenial (30-45),Laki-laki,26,0,0,1,1,1,1,1,0.9311
+SIM-1250,Gen Z (18-29),Perempuan,17,0,0,0,0,0,0,0,0.1338
+SIM-0021,Milenial (30-45),Laki-laki,19,0,0,0,0,0,0,0,0.214
+SIM-0212,Milenial (30-45),Laki-laki,15,0,0,0,0,0,0,0,0.4195
+SIM-0501,Gen Z (18-29),Laki-laki,8,0,0,0,0,0,0,0,0.434
+SIM-0710,Gen Z (18-29),Laki-laki,27,1,0,0,0,0,1,0,0.4907
+SIM-0491,Milenial (30-45),Laki-laki,21,0,0,0,1,0,0,0,0.5132
+SIM-0926,Milenial (30-45),Perempuan,12,0,0,0,0,0,0,0,0.097
+SIM-1239,Milenial (30-45),Perempuan,17,0,0,0,0,0,0,0,0.2641
+SIM-0033,Milenial (30-45),Laki-laki,17,0,0,0,0,0,0,0,0.1842
+SIM-1131,Gen Z (18-29),Laki-laki,24,0,0,0,0,0,0,0,0.1514
+SIM-1187,Gen Z (18-29),Laki-laki,21,0,0,0,1,0,1,0,0.6127
+SIM-1255,Milenial (30-45),Perempuan,20,0,0,0,0,0,0,0,0.0839
+SIM-1824,Gen Z (18-29),Laki-laki,17,0,0,0,0,0,0,0,0.1098
+SIM-1659,Milenial (30-45),Laki-laki,25,0,0,0,0,0,0,0,0.4655
+SIM-1213,Milenial (30-45),Perempuan,17,0,0,0,0,0,0,0,0.0819
+SIM-0723,Gen Z (18-29),Laki-laki,17,0,0,0,1,0,1,0,0.6197
+SIM-0935,Milenial (30-45),Laki-laki,21,0,0,0,0,0,0,0,0.3735
+SIM-1670,Milenial (30-45),Laki-laki,18,0,0,0,0,0,0,0,0.2214
+SIM-0077,Milenial (30-45),Perempuan,22,0,0,0,1,1,1,0,0.5578
+SIM-1412,Milenial (30-45),Perempuan,4,0,0,0,0,0,0,0,0.1955
+SIM-1173,Milenial (30-45),Perempuan,17,0,0,0,0,0,0,0,0.1211
+SIM-0625,Gen Z (18-29),Perempuan,29,1,0,1,1,1,1,0,0.7663
+SIM-1646,Gen Z (18-29),Perempuan,16,0,0,0,0,0,0,0,0.238
+SIM-0547,Gen Z (18-29),Laki-laki,29,1,0,1,1,1,1,1,0.8785
+SIM-1850,Milenial (30-45),Perempuan,13,0,0,0,0,0,0,0,0.1222
+SIM-1917,Milenial (30-45),Perempuan,24,0,0,0,0,0,0,0,0.2381
+SIM-1061,Milenial (30-45),Laki-laki,21,0,0,0,0,0,0,0,0.3715
+SIM-0260,Gen Z (18-29),Laki-laki,16,0,0,0,0,0,0,0,0.1927
+SIM-0302,Milenial (30-45),Laki-laki,27,1,0,0,0,0,0,0,0.1223
+SIM-1290,Gen Z (18-29),Laki-laki,28,1,0,1,1,1,1,1,0.9461
+SIM-1822,Gen Z (18-29),Perempuan,22,0,0,1,1,1,1,0,0.5796
+SIM-1388,Gen Z (18-29),Laki-laki,17,0,0,0,0,0,0,0,0.2738
+SIM-1719,Gen Z (18-29),Perempuan,21,0,0,0,0,0,0,0,0.3758
+SIM-1899,Gen Z (18-29),Perempuan,18,0,0,1,1,1,1,1,0.6315
+SIM-0259,Milenial (30-45),Laki-laki,32,1,0,0,0,0,0,0,0.4013
+SIM-1218,Milenial (30-45),Perempuan,15,0,0,0,0,0,0,0,0.0956
+SIM-1022,Milenial (30-45),Perempuan,11,0,0,0,0,0,0,0,0.1479
+SIM-1816,Milenial (30-45),Laki-laki,27,1,0,0,1,1,1,0,0.6317
+SIM-1486,Gen Z (18-29),Laki-laki,24,0,0,0,1,0,0,0,0.5163
+SIM-1351,Milenial (30-45),Laki-laki,38,1,0,1,1,1,1,1,0.9178
+SIM-1495,Gen Z (18-29),Perempuan,13,0,0,0,0,0,0,0,0.3801
+SIM-1599,Gen Z (18-29),Laki-laki,10,0,0,0,0,0,0,0,0.4146
+SIM-0739,Gen Z (18-29),Perempuan,9,0,0,0,0,0,0,0,0.0305
+SIM-0600,Gen Z (18-29),Laki-laki,19,0,0,0,0,0,0,0,0.2026
+SIM-1482,Milenial (30-45),Perempuan,5,0,0,0,1,1,1,1,0.7016
+SIM-1374,Milenial (30-45),Perempuan,13,0,0,0,0,0,0,0,0.1521
+SIM-1278,Gen Z (18-29),Perempuan,19,0,0,0,0,0,0,0,0.2647
+SIM-0543,Gen Z (18-29),Perempuan,20,0,0,0,0,0,0,0,0.2918
+SIM-1723,Milenial (30-45),Perempuan,36,1,0,0,0,0,1,0,0.4089
+SIM-0683,Milenial (30-45),Perempuan,31,1,0,0,0,1,1,0,0.4553
+SIM-0346,Gen Z (18-29),Laki-laki,13,0,0,0,0,0,0,0,0.2289
+SIM-1355,Gen Z (18-29),Perempuan,40,1,0,1,1,1,1,1,0.9304
+SIM-0769,Gen Z (18-29),Perempuan,17,0,0,0,1,0,1,0,0.5525
+SIM-1298,Gen Z (18-29),Perempuan,24,0,0,0,0,0,0,0,0.4327
+SIM-0940,Gen Z (18-29),Perempuan,19,0,0,1,0,0,0,0,0.3129
+SIM-0504,Gen Z (18-29),Perempuan,25,0,0,0,0,0,0,0,0.3719
+SIM-1031,Gen Z (18-29),Perempuan,21,0,0,0,0,0,0,0,0.0816
+SIM-1089,Gen Z (18-29),Perempuan,25,0,0,0,0,0,0,0,0.2726
+SIM-1790,Gen Z (18-29),Perempuan,21,0,0,0,0,0,0,0,0.0726
+SIM-1500,Gen Z (18-29),Laki-laki,21,0,0,0,0,0,0,0,0.1693
+SIM-0910,Gen Z (18-29),Perempuan,33,1,0,1,1,1,1,0,0.7433
+SIM-1092,Gen Z (18-29),Perempuan,19,0,0,0,0,0,0,0,0.1532
+SIM-0278,Gen Z (18-29),Laki-laki,15,0,0,0,0,0,0,0,0.1415
+SIM-1623,Milenial (30-45),Laki-laki,31,1,0,1,1,0,0,0,0.5225
+SIM-0159,Gen Z (18-29),Perempuan,22,0,0,0,0,0,0,0,0.1583
+SIM-1519,Milenial (30-45),Perempuan,22,0,0,0,0,0,1,0,0.2904
+SIM-1119,Gen Z (18-29),Laki-laki,26,0,0,1,1,1,1,1,0.639
+SIM-0805,Milenial (30-45),Laki-laki,14,0,0,0,0,0,0,0,0.2415
+SIM-0579,Gen Z (18-29),Laki-laki,26,0,0,0,1,0,1,0,0.6295
+SIM-0201,Gen Z (18-29),Laki-laki,6,0,0,0,0,0,0,0,0.2606
+SIM-0647,Gen Z (18-29),Laki-laki,15,0,0,0,0,0,0,0,0.0877
+SIM-1095,Gen Z (18-29),Perempuan,37,1,0,0,0,0,0,0,0.207
+SIM-0191,Gen Z (18-29),Perempuan,30,1,0,1,1,1,1,1,0.7694
+SIM-0724,Gen Z (18-29),Laki-laki,13,0,0,0,0,0,0,0,0.1149
+SIM-0005,Gen Z (18-29),Perempuan,34,1,0,1,1,1,1,0,0.658
+SIM-0464,Gen Z (18-29),Perempuan,16,0,0,0,0,0,0,0,0.1318
+SIM-1884,Gen Z (18-29),Perempuan,19,0,0,1,1,1,1,1,0.837
+SIM-1124,Milenial (30-45),Laki-laki,15,0,0,1,1,1,1,1,0.5922
+SIM-0360,Milenial (30-45),Laki-laki,15,0,0,1,1,1,0,1,0.6389
+SIM-1993,Milenial (30-45),Laki-laki,19,0,0,0,0,0,0,0,0.4144
+SIM-0408,Gen Z (18-29),Tidak ingin menyebutkan,29,1,0,1,1,1,1,1,0.8013
+SIM-1419,Gen Z (18-29),Perempuan,30,1,0,1,1,1,1,1,0.9285
+SIM-1685,Gen Z (18-29),Perempuan,25,0,0,0,0,0,0,0,0.1956
+SIM-1520,Milenial (30-45),Perempuan,23,0,0,0,0,0,0,0,0.4139
+SIM-1421,Milenial (30-45),Laki-laki,39,1,0,1,1,1,1,1,0.8136
+SIM-0416,Gen Z (18-29),Laki-laki,23,0,0,0,0,0,0,0,0.2473
+SIM-1162,Milenial (30-45),Perempuan,8,0,0,0,0,0,0,0,0.0373
+SIM-1389,Gen Z (18-29),Laki-laki,20,0,0,0,0,0,0,0,0.3472
+SIM-1511,Gen Z (18-29),Tidak ingin menyebutkan,21,0,0,0,1,0,0,1,0.519
+SIM-0285,Milenial (30-45),Laki-laki,12,0,0,0,0,0,0,0,0.4551
+SIM-1624,Milenial (30-45),Perempuan,26,0,0,1,1,1,1,1,0.7916
+SIM-1693,Gen Z (18-29),Perempuan,26,0,0,0,1,1,1,0,0.7319
+SIM-1345,Gen Z (18-29),Laki-laki,20,0,0,0,0,0,0,0,0.3001
+SIM-1167,Milenial (30-45),Laki-laki,15,0,0,0,0,0,0,0,0.3349
+SIM-0066,Milenial (30-45),Laki-laki,27,1,0,0,0,0,0,0,0.2912
+SIM-1572,Milenial (30-45),Laki-laki,19,0,0,0,0,0,0,0,0.2245
+SIM-1821,Milenial (30-45),Laki-laki,15,0,0,0,0,0,0,0,0.0624
+SIM-1638,Milenial (30-45),Perempuan,24,0,0,0,0,0,0,0,0.4455
+SIM-1840,Gen Z (18-29),Laki-laki,32,1,0,1,1,1,1,1,0.8076
+SIM-0042,Milenial (30-45),Perempuan,33,1,0,1,1,1,1,1,0.9162
+SIM-1587,Gen Z (18-29),Perempuan,21,0,0,0,0,0,0,0,0.1268
+SIM-1037,Milenial (30-45),Tidak ingin menyebutkan,34,1,0,1,1,1,1,0,0.7851
+SIM-1090,Gen Z (18-29),Laki-laki,17,0,0,0,0,0,0,0,0.2108
+SIM-0114,Milenial (30-45),Laki-laki,11,0,0,0,0,0,0,0,0.1204
+SIM-0941,Milenial (30-45),Laki-laki,24,0,0,0,0,0,0,0,0.0495
+SIM-1866,Milenial (30-45),Laki-laki,22,0,0,1,1,1,1,0,0.5849
+SIM-1516,Gen Z (18-29),Laki-laki,32,1,0,1,1,1,1,1,0.9508
+SIM-1521,Milenial (30-45),Perempuan,29,1,0,0,1,0,0,0,0.5087
+SIM-1894,Gen Z (18-29),Perempuan,1,0,0,0,0,0,0,0,0.0589
+SIM-0874,Milenial (30-45),Perempuan,20,0,0,1,1,1,1,0,0.5919
+SIM-1130,Gen Z (18-29),Perempuan,26,0,0,0,1,1,1,0,0.5323
+SIM-1831,Milenial (30-45),Perempuan,18,0,0,0,0,0,0,0,0.0559
+SIM-1841,Gen Z (18-29),Laki-laki,20,0,0,1,1,1,1,1,0.7484
+SIM-0015,Milenial (30-45),Perempuan,23,0,0,0,0,0,0,0,0.0615
+SIM-0947,Gen Z (18-29),Perempuan,16,0,0,0,0,0,0,0,0.2938
+SIM-0808,Gen Z (18-29),Perempuan,22,0,0,0,0,0,0,0,0.304
+SIM-0403,Gen Z (18-29),Laki-laki,39,1,0,0,1,1,0,0,0.5157
+SIM-1470,Gen Z (18-29),Laki-laki,29,1,0,1,1,1,1,0,0.6144
+SIM-1909,Milenial (30-45),Perempuan,22,0,0,0,0,0,0,0,0.448
+SIM-0946,Gen Z (18-29),Perempuan,19,0,0,1,1,1,1,0,0.6747
+SIM-0404,Milenial (30-45),Laki-laki,9,0,0,1,0,0,0,0,0.3924
+SIM-0254,Gen Z (18-29),Perempuan,37,1,0,1,1,1,1,0,0.5944
+SIM-0495,Milenial (30-45),Laki-laki,36,1,0,1,1,1,1,1,0.8778
+SIM-0806,Gen Z (18-29),Laki-laki,13,0,0,0,0,0,0,0,0.0862
+SIM-0221,Gen Z (18-29),Laki-laki,23,0,0,0,0,0,0,0,0.2923
+SIM-0994,Gen Z (18-29),Perempuan,21,0,0,0,1,0,1,0,0.5799
+SIM-1080,Gen Z (18-29),Perempuan,26,0,0,0,1,1,1,0,0.6745
+SIM-1728,Milenial (30-45),Laki-laki,18,0,0,0,0,0,0,0,0.0492
+SIM-0040,Milenial (30-45),Laki-laki,23,0,0,1,0,0,0,0,0.4249
+SIM-1617,Gen Z (18-29),Laki-laki,31,1,0,0,1,0,0,1,0.5187
+SIM-0914,Milenial (30-45),Perempuan,20,0,0,0,0,0,0,0,0.1333
+SIM-0664,Milenial (30-45),Laki-laki,14,0,0,0,0,0,0,0,0.2659
+SIM-1758,Gen Z (18-29),Perempuan,16,0,0,0,0,0,0,0,0.2812
+SIM-0845,Gen Z (18-29),Laki-laki,15,0,0,0,0,0,0,0,0.1928
+SIM-1506,Milenial (30-45),Perempuan,27,1,0,1,1,1,1,1,0.5992
+SIM-1531,Gen Z (18-29),Laki-laki,14,0,0,0,0,0,0,0,0.1963
+SIM-0629,Gen Z (18-29),Laki-laki,33,1,0,0,1,0,0,0,0.5048
+SIM-1382,Gen Z (18-29),Tidak ingin menyebutkan,16,0,0,0,0,0,1,0,0.4549
+SIM-1885,Milenial (30-45),Laki-laki,16,0,0,0,0,0,0,0,0.0771
+SIM-0851,Milenial (30-45),Perempuan,30,1,0,0,0,0,0,0,0.4328
+SIM-0696,Milenial (30-45),Perempuan,12,0,0,0,0,0,0,0,0.0402
+SIM-0867,Gen Z (18-29),Perempuan,27,1,0,0,0,0,0,0,0.4301
+SIM-1754,Gen Z (18-29),Tidak ingin menyebutkan,24,0,0,1,1,1,0,1,0.6101
+SIM-0855,Gen Z (18-29),Perempuan,36,1,0,0,1,1,1,0,0.578
+SIM-1912,Milenial (30-45),Perempuan,19,0,0,0,0,0,0,0,0.2836
+SIM-0672,Milenial (30-45),Laki-laki,13,0,0,0,0,0,0,0,0.0955
+SIM-0554,Milenial (30-45),Laki-laki,17,0,0,0,0,0,0,0,0.249
+SIM-0701,Milenial (30-45),Perempuan,21,0,0,0,1,1,1,0,0.6193
+SIM-1115,Milenial (30-45),Perempuan,15,0,0,0,0,0,0,0,0.2464
+SIM-1196,Milenial (30-45),Perempuan,16,0,0,1,1,0,0,0,0.5009
+SIM-1172,Gen Z (18-29),Laki-laki,20,0,0,0,0,0,0,0,0.117
+SIM-1710,Milenial (30-45),Perempuan,11,0,0,0,0,0,0,0,0.2213
+SIM-1160,Milenial (30-45),Perempuan,19,0,0,0,0,1,0,0,0.3958
+SIM-0427,Gen Z (18-29),Perempuan,21,0,0,0,0,1,0,0,0.4686
+SIM-0944,Milenial (30-45),Perempuan,24,0,0,0,0,0,0,0,0.4282
+SIM-0024,Milenial (30-45),Laki-laki,20,0,0,1,1,1,1,0,0.7471
+SIM-1540,Milenial (30-45),Laki-laki,9,0,0,0,0,0,0,0,0.0474
+SIM-0557,Milenial (30-45),Perempuan,20,0,0,0,0,0,0,0,0.0435
+SIM-0692,Gen Z (18-29),Perempuan,22,0,0,0,0,0,0,0,0.0911
+SIM-1277,Milenial (30-45),Perempuan,20,0,0,0,0,0,0,0,0.1853
+SIM-1551,Gen Z (18-29),Perempuan,24,0,0,0,0,0,0,0,0.3763
